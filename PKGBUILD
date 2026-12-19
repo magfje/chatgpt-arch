@@ -1,5 +1,5 @@
 pkgname=chatgpt-native-bin
-pkgver=26.1215.40051
+pkgver=26.1215.41732
 pkgrel=1
 pkgdesc="Official OpenAI ChatGPT desktop app, repackaged for Arch Linux"
 arch=('x86_64' 'aarch64')
@@ -48,13 +48,13 @@ conflicts=('chatgpt')
 options=('!debug' '!strip')
 
 _repo_base='https://persistent.oaistatic.com/codex-app-prod/linux/deb'
-_deb_path_x86_64='pool/main/c/chatgpt/chatgpt_26.1215.40051_amd64.deb'
-_deb_path_aarch64='pool/main/c/chatgpt/chatgpt_26.1215.40051_arm64.deb'
+_deb_path_x86_64='pool/main/c/chatgpt/chatgpt_26.1215.41732_amd64.deb'
+_deb_path_aarch64='pool/main/c/chatgpt/chatgpt_26.1215.41732_arm64.deb'
 
 source_x86_64=("chatgpt_${pkgver}_amd64.deb::${_repo_base}/${_deb_path_x86_64}")
 source_aarch64=("chatgpt_${pkgver}_arm64.deb::${_repo_base}/${_deb_path_aarch64}")
-sha256sums_x86_64=('8b754c36beda7e79bc8deeee2a81e674c7d23062a350019966ba76fbac1a68f5')
-sha256sums_aarch64=('993b81fc16820678bbb1361089cf37de50f87344ec46d5c218a064b490b16b26')
+sha256sums_x86_64=('35f490c7ccc48228f34078d1f226149cd768b306c2015d8e0538b11101041ba1')
+sha256sums_aarch64=('aba6d3a47e8504842e1a7ffa415648bc511c50ae81ec0b784f1fbec8d42a1c93')
 
 prepare() {
   local deb_arch
