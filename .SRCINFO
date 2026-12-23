@@ -1,6 +1,6 @@
 pkgbase = chatgpt-native-bin
 	pkgdesc = Official OpenAI ChatGPT desktop app, repackaged for Arch Linux
-	pkgver = 26.1218.42203
+	pkgver = 26.1218.51550
 	pkgrel = 1
 	url = https://learn.chatgpt.com/docs/linux/linux-app
 	arch = x86_64
@@ -40,13 +40,13 @@ pkgbase = chatgpt-native-bin
 	optdepends = git: repository integration
 	optdepends = trash-cli: desktop trash integration
 	optdepends = vulkan-driver: hardware Vulkan implementation
-	provides = chatgpt=26.1218.42203
+	provides = chatgpt=26.1218.51550
 	conflicts = chatgpt
 	options = !debug
 	options = !strip
-	source_x86_64 = chatgpt_26.1218.42203_amd64.deb::https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.42203_amd64.deb
-	sha256sums_x86_64 = d4dfb21d0a68b8b14f6d31dbe56fdfefc32855fa30a47817bd35ba6b9a530c4b
-	source_aarch64 = chatgpt_26.1218.42203_arm64.deb::https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.42203_arm64.deb
-	sha256sums_aarch64 = 1dca18fa104bcdf1c2df1581acb7a0d42908d565d418b394ccf5db428742c6a0
+	source_x86_64 = chatgpt_26.1218.51550_amd64.deb::https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.51550_amd64.deb
+	sha256sums_x86_64 = cb236399f84e7c71f5507bf3c5f1bebed5e1d23e69c941ffd336899a00444201
+	source_aarch64 = chatgpt_26.1218.51550_arm64.deb::https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.51550_arm64.deb
+	sha256sums_aarch64 = b5eeb77a556ae83bc573e1a1c756df1e4a126e8d1e34ab9777688a5e2eebec26
 
 pkgname = chatgpt-native-bin
